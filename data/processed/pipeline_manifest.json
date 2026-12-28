@@ -1,31 +1,6 @@
 {
   "runs": [
     {
-      "started_at": "2026-08-10T07:51:48.744707+00:00",
-      "stages": [
-        {
-          "stage": "download",
-          "status": "ok",
-          "seconds": 7.5
-        },
-        {
-          "stage": "chunk",
-          "status": "ok",
-          "seconds": 28.4
-        },
-        {
-          "stage": "embed",
-          "status": "ok",
-          "seconds": 178.9
-        }
-      ],
-      "new_filings": 2,
-      "corpus_filings": 16,
-      "result": "rebuilt",
-      "chunk_count": 5953,
-      "finished_at": "2026-08-10T07:55:23.534428+00:00"
-    },
-    {
       "started_at": "2026-08-17T07:05:59.398135+00:00",
       "stages": [
         {
@@ -499,6 +474,31 @@
       "result": "rebuilt",
       "chunk_count": 7303,
       "finished_at": "2026-12-21T14:48:22.558148+00:00"
+    },
+    {
+      "started_at": "2026-12-28T16:00:23.278481+00:00",
+      "stages": [
+        {
+          "stage": "download",
+          "status": "ok",
+          "seconds": 11.5
+        },
+        {
+          "stage": "chunk",
+          "status": "ok",
+          "seconds": 22.4
+        },
+        {
+          "stage": "embed",
+          "status": "ok",
+          "seconds": 169.1
+        }
+      ],
+      "new_filings": 6,
+      "corpus_filings": 20,
+      "result": "rebuilt",
+      "chunk_count": 7303,
+      "finished_at": "2026-12-28T16:03:46.277262+00:00"
     }
   ],
   "known_filings": [
